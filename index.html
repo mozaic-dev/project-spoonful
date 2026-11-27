@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spoonful | Home</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Slick -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+
+    <!-- JQuery -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+    ></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <!-- container -->
+    <div class="mx-auto">
+      <!-- Header -->
+      <header class="header-container bg-[#D1D9C8] border-b-2 border-[#2f2822]">
+        <div
+          class="header-content mx-auto py-[20px] px-auto w-[1200px] bg-[#D1D9C8] t-btn-nav text-[#2f2822] flex justify-between items-center"
+        >
+          <img
+            class="logo h-[32px]"
+            src="images/logo.svg"
+            alt="Spoonful Logo"
+          />
+          <div class="nav-container flex gap-[40px]">
+            <a href="home.html" class="nav nav-active">HOME</a>
+            <a href="recipes.html" class="nav">RECIPES</a>
+            <a href="mouthful.html" class="nav">MOUTHFUL</a>
+            <a href="about.html" class="nav">ABOUT</a>
+          </div>
+          <div
+            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-2 border-[#2f2822] rounded-full"
+          >
+            SIGN IN
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <!-- Carousel Section -->
+      <div class="relative font_supreme-bold">
+        <div class="carousel bg-[#424E38] py-[36px]">
+          <img
+            class="w-[720px] max-h-[480px] object-cover mx-[12px] rounded-[16px]"
+            src="https://images.unsplash.com/photo-1567891026259-c133718572a4?q=80&w=3270&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          />
+          <img
+            class="w-[720px] max-h-[480px] object-cover mx-[12px] rounded-[16px]"
+            src="images/cookie.jpeg"
+          />
+          <img
+            class="w-[720px] max-h-[480px] object-cover mx-[12px] rounded-[16px]"
+            src="https://images.unsplash.com/photo-1626200949817-4719bd60000b?q=80&w=2924&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          />
+          <img
+            class="w-[720px] max-h-[480px] object-cover mx-[12px] rounded-[16px]"
+            src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          />
+        </div>
+        <div
+          class="caption-bar bg-[#EDEBE7] text-[#2F2822] flex w-[720px] px-[16px] h-[56px] mx-auto items-center place-content-between absolute inset-x-0 bottom-[36px] rounded-b-[16px]"
+        >
+          <div class="slide-title t-h4">
+            <h4>Walnuts Croissants</h4>
+            <h4>
+              <a href="#"> Chocolate Date Pecan Cookies </a>
+            </h4>
+            <h4>Red Pepper Soup</h4>
+            <h4>Pizza Margherita</h4>
+          </div>
+          <div class="nav flex items-center gap-[12px]">
+            <button
+              id="btn-prev"
+              type="button"
+              class="h-[32px] w-[32px] rounded-full bg-[#E8A217] flex items-center justify-center"
+            >
+              <i
+                data-lucide="arrow-left"
+                class="stroke-2 size-[18px] curosr-pointer"
+              ></i>
+            </button>
+
+            <div class="dots flex my-auto"></div>
+
+            <button
+              id="btn-next"
+              type="button"
+              aria-label="Next slide"
+              class="h-[32px] w-[32px] rounded-full bg-[#E8A217] flex items-center justify-center"
+            >
+              <i
+                data-lucide="arrow-right"
+                class="stroke-2 size-[18px] cursor-pointer"
+              ></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Script (Slick) -->
+      <script type="text/javascript">
+        $(".carousel").slick({
+          asNavFor: ".slide-title",
+          draggable: false,
+          waitForAnimate: false,
+          speed: 0,
+          arrows: false,
+          variableWidth: true,
+          centerMode: true,
+          centerPadding: "60px",
+          slidesToShow: 3,
+          appendDots: ".dots",
+          dots: true,
+        });
+        $(".slide-title").slick({
+          asNavFor: ".carousel",
+          draggable: false,
+          speed: 0,
+          prevArrow: "#btn-prev",
+          nextArrow: "#btn-next",
+        });
+      </script>
+
+      <!-- Carousel Styling -->
+      <style type="text/css">
+        .carousel img {
+          filter: brightness(0.8) saturate(0.3);
+          outline: solid 1px #edebe7;
+          outline-offset: -1px;
+        }
+
+        .carousel .slick-center {
+          filter: brightness(1) saturate(1);
+          outline: solid 8px #edebe7;
+          outline-offset: -8px;
+        }
+
+        .slide-title.slick-slider {
+          display: flex;
+          width: 300px;
+        }
+
+        .slick-dotted.slick-slider {
+          margin-bottom: unset;
+        }
+
+        .slick-dots {
+          position: unset;
+          bottom: unset;
+          display: flex;
+          width: unset;
+          padding: 0;
+          margin: 0;
+          list-style: none;
+          text-align: center;
+        }
+
+        .slick-dots li {
+          width: 8px;
+          height: 8px;
+          margin: 0 5px;
+        }
+
+        .slick-dots li button {
+          padding: 0;
+          width: 8px;
+          height: 8px;
+          border: solid 1px #2f2822;
+          border-radius: 100%;
+        }
+
+        .slick-dots li button::before {
+          content: "";
+          padding: 0;
+          width: 8px;
+          height: 8px;
+          border-radius: 100%;
+          background-color: transparent;
+        }
+
+        .slick-dots li.slick-active button::before {
+          content: "";
+          opacity: 1;
+          border: none;
+          background-color: #2f2822;
+        }
+      </style>
+
+      <!-- Featured Section -->
+      <div class="mx-auto flex w-[1200px] py-[36px] text-[#2F2822] gap-[40px]">
+        <!-- Recipes -->
+        <div class="block1 flex flex-col w-full gap-[16px]">
+          <div class="block_title flex items-center place-content-between">
+            <h3 class="t-h3">What's Cooking</h3>
+            <a
+              href="recipes.html"
+              class="flex items-center underline cursor-pointer"
+            >
+              View all Recipes
+              <i
+                data-lucide="arrow-right"
+                class="stroke-[2] size-[16px] curosr-pointer mt-[3px]"
+              ></i>
+            </a>
+          </div>
+          <div
+            class="featured-card bg-[#D1D9C8] flex gap-[24px] p-[16px] rounded-[16px]"
+          >
+            <img
+              class="size-[160px] object-cover aspect-square rounded-[16px]"
+              src="https://images.unsplash.com/photo-1630436749132-9dbac9fc63a3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Garlic Herb Biscuits"
+            />
+            <div
+              class="recipe-info flex flex-col place-content-between py-[8px]"
+            >
+              <div class="info-about">
+                <h4 class="t-h4">Garlic Herb Biscuits</h4>
+                <p class="t-body-sm">
+                  Flaky, buttery biscuits flecked with garlic and fresh herbs.
+                  Perfect warm with soup or topped with a generous pat of
+                  butter.
+                </p>
+              </div>
+              <div class="info-meta flex gap-[16px]">
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="timer"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  30 min
+                </div>
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="star"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  4.5 / 5
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="featured-card bg-[#D1D9C8] flex gap-[24px] p-[16px] rounded-[16px] hover:outline-[1px] hover:outline-[#2F2822] hover:outline-offset-[-1px] cursor-pointer"
+            onclick="window.location.replace('recipes.html')"
+          >
+            <img
+              class="size-[160px] object-cover aspect-square rounded-[16px]"
+              src="images/cookie.jpeg"
+              alt="Chocolate Date Pecan Cookies"
+            />
+            <div
+              class="recipe-info flex flex-col place-content-between py-[8px]"
+            >
+              <div class="info-about">
+                <h4 class="t-h4">Chocolate Date Pecan Cookies</h4>
+                <p class="t-body-sm">
+                  A sweeter cookie doesn't need more chocolate or sugar. This
+                  fills the need for sweets with some added nutrients.
+                </p>
+              </div>
+              <div class="info-meta flex gap-[16px]">
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="timer"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  75 min
+                </div>
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="star"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  5 / 5
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="featured-card bg-[#D1D9C8] flex gap-[24px] p-[16px] rounded-[16px]"
+          >
+            <img
+              class="size-[160px] object-cover aspect-square rounded-[16px]"
+              src="https://images.unsplash.com/photo-1777157508989-6c0faa98ba46?q=80&w=1654&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Apple Tart"
+            />
+            <div
+              class="recipe-info flex flex-col place-content-between py-[8px]"
+            >
+              <div class="info-about">
+                <h4 class="t-h4">Apple Tart</h4>
+                <p class="t-body-sm">
+                  A buttery apple tart with a crisp pastry shell, tender
+                  cinnamon-spiced apples, and a golden glaze. Best served warm
+                  with vanilla ice cream.
+                </p>
+              </div>
+              <div class="info-meta flex gap-[16px]">
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="timer"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  85 min
+                </div>
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="star"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  4.4 / 5
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="featured-card bg-[#D1D9C8] flex gap-[24px] p-[16px] rounded-[16px]"
+          >
+            <img
+              class="size-[160px] object-cover aspect-square rounded-[16px]"
+              src="https://vidarbergum.com/wp-content/uploads/2026/08/maqluba-palestinian-upside-down-rice-lamb-aubergine.jpg"
+              alt="Maqlouba"
+            />
+            <div
+              class="recipe-info flex flex-col place-content-between py-[8px]"
+            >
+              <div class="info-about">
+                <h4 class="t-h4">Maqlouba</h4>
+                <p class="t-body-sm">
+                  A layered Middle Eastern rice dish with chicken, eggplant, and
+                  aromatic spices. Serve inverted fcalloutor a golden, fragrant
+                  presentation.
+                </p>
+              </div>
+              <div class="info-meta flex gap-[16px]">
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="timer"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  90 min
+                </div>
+                <div class="flex items-center gap-[4px] t-caption">
+                  <i
+                    data-lucide="star"
+                    class="stroke-[2] size-[16px] curosr-pointer"
+                  ></i>
+                  4.2 / 5
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blogs + Newsletter -->
+        <div class="block2 flex flex-col w-full gap-[40px]">
+          <div
+            class="blog-snippet bg-[#D1D9C8] flex flex-col gap-[16px] px-[36px] py-[24px] border-[1px] border-[#2F2822] rounded-[16px]"
+          >
+            <div class="block_title flex items-center place-content-between">
+              <h3 class="t-h3">That's a Mouthful</h3>
+              <a href="mouthful.html" class="flex underline cursor-pointer">
+                View all Blogs
+                <i
+                  data-lucide="arrow-right"
+                  class="stroke-[2] size-[16px] curosr-pointer mt-[3px]"
+                ></i>
+              </a>
+            </div>
+            <div class="blog-list flex flex-col gap-[12px]">
+              <div class="blog-item flex flex-col gap-[12px]">
+                <h4 class="blog-title t-h4">Finding the Right Cake</h4>
+                <p class="snippet t-body-sm">
+                  Finding the right cake recipe is rarely a single bake. Follow
+                  the trial batches, tasting notes, and small adjustments that
+                  turn a promising recipe into one worth keeping—from a tender
+                  crumb and golden edges to a flavor that tastes like home.
+                </p>
+                <div class="flex flex-row-reverse">
+                  <button
+                    class="t-caption w-[80px] h-[32px] bg-[#424E38] text-[#EDEBE7] flex items-center justify-center rounded-[8px]"
+                    type="button"
+                  >
+                    <a href="mouthful.html"> Read More </a>
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="separator w-full h-[1px] bg-[#2F2822] opacity-[30%]"
+              ></div>
+
+              <div class="blog-item flex flex-col gap-[16px]">
+                <h4 class="blog-title t-h4">
+                  Why Pecan Tart Is the Perfect Fall Dessert
+                </h4>
+                <p class="snippet t-body-sm">
+                  From the nutty flavour to the golden-brown finish, discover
+                  why this classic tart is a crowd-pleaser every time. A
+                  well-balanced filling of caramelized sugar, melted butter, and
+                  toasted pecans creates a deep, comforting flavour that feels
+                  especially right in autumn. The best versions rely on a
+                  buttery, crumbly crust that holds its shape without becoming
+                  tough, and a filling that is gooey but not too runny.
+                </p>
+                <div class="flex flex-row-reverse">
+                  <button
+                    class="t-caption w-[80px] h-[32px] bg-[#424E38] text-[#EDEBE7] flex items-center justify-center rounded-[8px]"
+                    type="button"
+                  >
+                    Read More
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="newsletter bg-[#E8A217] flex grow border-[1px] border-[#2F2822] px-[48px] py-[36px] rounded-[16px]"
+          >
+            <div
+              class="news-content flex flex-col place-content-between bg-[#EDEBE7] border-[2px] border-[#2F2822] p-[36px] rounded-[16px]"
+            >
+              <div class="flex flex-col gap-[8px]">
+                <h2 class="t-h2">Your Monthly Digest!</h2>
+                <p class="t-body">
+                  Get new recipes, kitchen stories, and weekend cooking ideas
+                  delivered first Thursday of each month.
+                </p>
+              </div>
+              <div class="news-join flex flex-col gap-[8px]">
+                <div class="flex place-content-between">
+                  <input
+                    class="h-[36px] px-[16px] w-[280px] border-[1px] border-[#2F2822] rounded-full"
+                    type="email"
+                    placeholder="Enter email address"
+                  />
+                  <button
+                    class="bg-[#2F2822] curoser-pointer t-btn text-[#EDEBE7] rounded-full w-[100px]"
+                  >
+                    Subscribe
+                  </button>
+                </div>
+                <div class="flex gap-[4px]">
+                  <p class="t-callout">
+                    Weekly recipes, kitchen stories, and cooking ideas.
+                  </p>
+                  <p class="font_supreme-bold text-[13px]">No spam, ever.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer
+        class="footer-container bg-[#D1D9C8] border-t-2 border-[#2f2822] pt-[36px] pb-[16px] flex flex-col gap-[16px] font_supreme-regular"
+      >
+        <div
+          class="footer-top mx-auto w-[1200px] bg-[#D1D9C8] flex justify-between items-top gap-[16px]"
+        >
+          <div class="footer-logo flex flex-col gap-[8px] items-start">
+            <img
+              class="logo h-[24px]"
+              src="images/logo.svg"
+              alt="Spoonful Logo"
+            />
+            <p class="footer-description font_supreme-regular text-[14px]">
+              Discover recipes from home cooks and professional chefs,
+              <br />
+              share stories from their kitchens.
+            </p>
+          </div>
+          <div class="footer-links flex gap-[32px] text-[12px]">
+            <div class="footer-recipes flex gap-[16px]">
+              <div class="footer-recipes-cusine flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold">RECIPES</p>
+                <a href="#">Asian</a>
+                <a href="#">French</a>
+                <a href="#">Italian</a>
+                <a href="#">Middle Eastern</a>
+                <a href="#">Mexican</a>
+              </div>
+              <div class="footer-recipes-meal flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold opacity-0">
+                  RECIPES
+                </p>
+                <a href="#">Breakfast</a>
+                <a href="#">Lunch / Dinner</a>
+                <a href="#">Appetizers / Sides</a>
+                <a href="#">Desserts / Snacks</a>
+              </div>
+            </div>
+            <div class="footer-mouthful flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">MOUTHFUL</p>
+              <a href="#">Recipe Development</a>
+              <a href="#">Kitchen Nightmares</a>
+              <a href="#">Product Reviews</a>
+              <a href="#">Hot Takes</a>
+            </div>
+            <div class="footer-about flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">ABOUT</p>
+              <a href="#">Our Story</a>
+              <a href="#">The Team</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Contact Us</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-line mx-auto w-[1200px] h-[1px] bg-[#2f2822]"></div>
+        <div
+          class="footer-bottom mx-auto w-[1200px] flex justify-between items-center text-[12px] text-[#2f2822]"
+        >
+          <p>&copy; 2026 Spoonful. All rights reserved.</p>
+          <div class="flex gap-[24px]">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Youtube</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      $(function () {
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

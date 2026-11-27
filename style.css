@@ -1,0 +1,132 @@
+@font-face {
+  font-family: "Recia";
+  src: url("fonts/Recia-Variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Supreme";
+  src: url("fonts/Supreme-Variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Obelmono";
+  src: url("fonts/ObelMono-VF.woff2") format("woff2");
+}
+
+.font_recia {
+  font-family: "Recia", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font_supreme-regular {
+  font-family: "Supreme", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.font_supreme-medium {
+  font-family: "Supreme", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.font_supreme-bold {
+  font-family: "Supreme", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.font_obelmono {
+  font-family: "Obelmono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.t-title {
+  font-family: "Recia", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 48px;
+}
+.t-h1 {
+  font-family: "Recia", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 36px;
+}
+.t-h2 {
+  font-family: "Recia", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 32px;
+}
+.t-h3 {
+  font-family: "Recia", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 24px;
+}
+.t-h4 {
+  font-family: "Recia", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 20px;
+}
+.t-body {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 16px;
+}
+.t-body-sm {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+}
+.t-quote {
+}
+.t-caption {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 12px;
+}
+.t-callout {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 13px;
+}
+.t-btn {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 14px;
+}
+.t-btn-sm {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 12px;
+}
+.t-btn-nav {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 16px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+a.nav:hover {
+  text-decoration: none;
+}
+
+.nav-active {
+  border-bottom: 2px solid #2f2822;
+}
+a.nav:hover {
+  border-bottom: 2px solid #2f2822;
+}

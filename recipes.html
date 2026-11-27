@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spoonful | Home</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Slick -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+
+    <!-- JQuery -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+    ></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <!-- container -->
+    <div class="mx-auto">
+      <!-- Header -->
+      <header class="header-container bg-[#D1D9C8] border-b-2 border-[#2f2822]">
+        <div
+          class="header-content mx-auto py-[20px] px-auto w-[1200px] bg-[#D1D9C8] t-btn-nav text-[#2f2822] flex justify-between items-center"
+        >
+          <img
+            class="logo h-[32px]"
+            src="images/logo.svg"
+            alt="Spoonful Logo"
+          />
+          <div class="nav-container flex gap-[40px]">
+            <a href="index.html" class="nav">HOME</a>
+            <a href="recipes.html" class="nav nav-active">RECIPES</a>
+            <a href="mouthful.html" class="nav">MOUTHFUL</a>
+            <a href="about.html" class="nav">ABOUT</a>
+          </div>
+          <div
+            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-2 border-[#2f2822] rounded-full"
+          >
+            SIGN IN
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div id="page-content"></div>
+
+      <!-- Footer -->
+      <footer
+        class="footer-container bg-[#D1D9C8] border-t-2 border-[#2f2822] pt-[36px] pb-[16px] flex flex-col gap-[16px] font_supreme-regular"
+      >
+        <div
+          class="footer-top mx-auto w-[1200px] bg-[#D1D9C8] flex justify-between items-top gap-[16px]"
+        >
+          <div class="footer-logo flex flex-col gap-[8px] items-start">
+            <img
+              class="logo h-[24px]"
+              src="images/logo.svg"
+              alt="Spoonful Logo"
+            />
+            <p class="footer-description font_supreme-regular text-[14px]">
+              Discover recipes from home cooks and professional chefs,
+              <br />
+              share stories from their kitchens.
+            </p>
+          </div>
+          <div class="footer-links flex gap-[32px] text-[12px]">
+            <div class="footer-recipes flex gap-[16px]">
+              <div class="footer-recipes-cusine flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold">RECIPES</p>
+                <a href="#">Asian</a>
+                <a href="#">French</a>
+                <a href="#">Italian</a>
+                <a href="#">Middle Eastern</a>
+                <a href="#">Mexican</a>
+              </div>
+              <div class="footer-recipes-meal flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold opacity-0">
+                  RECIPES
+                </p>
+                <a href="#">Breakfast</a>
+                <a href="#">Lunch / Dinner</a>
+                <a href="#">Appetizers / Sides</a>
+                <a href="#">Desserts / Snacks</a>
+              </div>
+            </div>
+            <div class="footer-mouthful flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">MOUTHFUL</p>
+              <a href="#">Recipe Development</a>
+              <a href="#">Kitchen Nightmares</a>
+              <a href="#">Product Reviews</a>
+              <a href="#">Hot Takes</a>
+            </div>
+            <div class="footer-about flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">ABOUT</p>
+              <a href="#">Our Story</a>
+              <a href="#">The Team</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Contact Us</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-line mx-auto w-[1200px] h-[1px] bg-[#2f2822]"></div>
+        <div
+          class="footer-bottom mx-auto w-[1200px] flex justify-between items-center text-[12px] text-[#2f2822]"
+        >
+          <p>&copy; 2026 Spoonful. All rights reserved.</p>
+          <div class="flex gap-[24px]">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Youtube</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

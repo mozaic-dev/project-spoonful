@@ -45,7 +45,7 @@
   font-family: "Recia", serif;
   font-weight: bold;
   font-style: normal;
-  font-size: 48px;
+  font-size: 44px;
 }
 .t-h1 {
   font-family: "Recia", serif;
@@ -84,7 +84,19 @@
   font-size: 14px;
   line-height: 18px;
 }
+.t-label {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 16px;
+}
 .t-quote {
+}
+.t-footnote {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 14px;
 }
 .t-caption {
   font-family: "Supreme", sans-serif;
@@ -95,6 +107,12 @@
 .t-callout {
   font-family: "Supreme", sans-serif;
   font-weight: normal;
+  font-style: normal;
+  font-size: 13px;
+}
+.t-callout-bold {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
   font-style: normal;
   font-size: 13px;
 }

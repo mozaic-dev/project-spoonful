@@ -53,7 +53,7 @@
             <a href="about.html" class="nav">ABOUT</a>
           </div>
           <div
-            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-2 border-[#2f2822] rounded-full"
+            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-1 hover:border-2 border-[#2f2822] rounded-full cursor-pointer"
           >
             SIGN IN
           </div>
@@ -135,7 +135,13 @@
 
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-
+    <script>
+      $(function () {
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      });
+    </script>
     <script src="script.js"></script>
   </body>
 </html>

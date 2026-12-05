@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spoonful | Chocolate Date Pecan Cookies</title>
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- Slick -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+
+    <!-- JQuery -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+    ></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <!-- container -->
+    <div class="mx-auto text-[#2F2822]">
+      <!-- Header -->
+      <header class="header-container bg-[#D1D9C8] border-b-2 border-[#2f2822]">
+        <div
+          class="header-content mx-auto py-[20px] px-auto w-[1200px] bg-[#D1D9C8] t-btn-nav text-[#2f2822] flex justify-between items-center"
+        >
+          <img
+            class="logo h-[32px]"
+            src="../images/logo.svg"
+            alt="Spoonful Logo"
+          />
+          <div class="nav-container flex gap-[40px]">
+            <a href="../index.html" class="nav">HOME</a>
+            <a href="../recipes.html" class="nav nav-active">RECIPES</a>
+            <a href="../mouthful.html" class="nav">MOUTHFUL</a>
+            <a href="../about.html" class="nav">ABOUT</a>
+          </div>
+          <div
+            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-1 hover:border-2 border-[#2f2822] rounded-full cursor-pointer"
+          >
+            SIGN IN
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <!-- Page Heading -->
+      <div class="mx-auto flex w-[1200px] my-[36px]">
+        <div
+          class="w-full flex items-center place-content-between py-[24px] border-y-[1px] border-[#2F2822]"
+        >
+          <h1 class="t-title">All The Recipes</h1>
+          <!-- Search Input Field -->
+          <div
+            class="h-[44px] flex items-center place-content-between gap-[8px]"
+          >
+            <input
+              class="t-footnote w-[320px] h-full px-[16px] border-[1px] border-[#2F2822] rounded-full"
+              type="search"
+              placeholder="Search recipes or ingredients"
+            />
+            <button
+              class="p-[13px] hover:bg-[#2F2822]/10 border-[1px] border-[#2F2822] rounded-full cursor-pointer"
+            >
+              <i data-lucide="search" class="stroke-[2] size-[16px]"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-auto flex w-[1200px] gap-[16px] mb-[36px]">
+        <!-- Ingredients -->
+        <div
+          class="w-1/4 bg-[#D1D9C8] flex flex-col gap-[16px] p-[24px] border border-[#2f2822] rounded-[16px]"
+        >
+          <div class="w-full flex items-center place-content-between">
+            <h3 class="t-h3">Filters</h3>
+            <button class="cursor-pointer hover:underline" type="reset">
+              <p class="t-caption">Reset All</p>
+            </button>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Meal -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Meal Type</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Breakfast</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Lunch / Dinner</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Appetizers / Sides</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                checked
+                class="border-black accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Desserts / Snacks</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Cuisine -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Cuisine</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Asian</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">French</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Italian</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Mexican</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Middle Eastern</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Diet -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Dietary Preference</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Dairy-free</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Gluten-free</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Halal</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Vegan</p>
+            </div>
+
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Vegetarian</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Recipe Time -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">
+              Max Recipe Time (hours)
+            </p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Unlimited</p>
+            </div>
+            <input
+              type="range"
+              min="0.5"
+              max="3"
+              step="0.5"
+              class="accent-[#2f2822]"
+            />
+            <div class="w-full flex place-content-between t-body-sm">
+              <p>0.5</p>
+              <p>1</p>
+              <p>1.5</p>
+              <p>2</p>
+              <p>2.5</p>
+              <p>3+</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="flex items-center justify-center w-full h-[44px] t-btn bg-[#E8A217] border-1 hover:border-2 border-[#2f2822] rounded-[8px] cursor-pointer"
+          >
+            Apply Filters
+          </button>
+        </div>
+
+        <!-- Story & Instructions -->
+        <div class="w-5/12 bg-blue-300 flex flex-col gap-[24px]"></div>
+
+        <!-- Photos & Comments -->
+        <div class="w-1/3 flex flex-col gap-[24px]">
+          <img
+            class="w-full aspect-square bg-slate-700 object-cover rounded-[16px]"
+            src="../images/recipe-1.jpg"
+          />
+          <div class="flex flex-col gap-[8px]">
+            <h4 class="t-h4">Community Comments</h4>
+            <div
+              class="flex flex-col bg-[#E8A217]/5 border-dashed border-[1px] border-[#2f2822] px-[24px] py-[16px] gap-[16px] rounded-[16px]"
+            >
+              <!-- Thread 1 -->
+              <div class="flex flex-col gap-[8px]">
+                <!-- Parent Comment -->
+                <div class="flex flex-col gap-[8px]">
+                  <div class="w-full flex place-content-between items-center">
+                    <div class="flex items-center gap-[8px]">
+                      <div
+                        class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                      >
+                        <i
+                          data-lucide="user-round"
+                          class="stroke-[2] size-[16px]"
+                        ></i>
+                      </div>
+                      <p class="t-callout-bold">Amelia L.</p>
+                    </div>
+                    <p class="t-caption">3 days ago</p>
+                  </div>
+                  <p class="w-full t-body-sm">
+                    The dates and pecans are such a good pairing. Loved the
+                    little caramel-like bites!
+                  </p>
+                  <div class="w-full flex place-content-between">
+                    <button
+                      type="button"
+                      class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                    >
+                      <i
+                        data-lucide="heart"
+                        class="fill-[#2f2822] size-[16px]"
+                      ></i>
+                      <p class="t-caption">8</p>
+                    </button>
+                    <button
+                      type="button"
+                      class="flex h-[28px] px-[8px] hover:bg-[#2F2822]/10 border-[1px] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                    >
+                      <i data-lucide="reply" class="stroke-[2] size-[16px]"></i>
+                      <p class="t-caption">Reply</p>
+                    </button>
+                  </div>
+                </div>
+                <!-- Child Comment -->
+                <div class="flex pl-[16px] gap-[8px]">
+                  <div
+                    class="w-[16px] h-[44px] border-l-[1px] border-b-[1px] border-[#2F2822]/50 rounded-bl-[8px]"
+                  ></div>
+                  <div class="flex flex-col gap-[8px]">
+                    <div class="w-full flex place-content-between items-center">
+                      <div class="flex items-center gap-[8px]">
+                        <div
+                          class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                        >
+                          <i
+                            data-lucide="user-round"
+                            class="stroke-[2] size-[16px]"
+                          ></i>
+                        </div>
+                        <p class="t-callout-bold">Sam K.</p>
+                      </div>
+                      <p class="t-caption">1 day ago</p>
+                    </div>
+                    <p class="w-full t-body-sm">
+                      Same here! The crunch from the pecans makes it.
+                    </p>
+                    <div class="w-full flex place-content-between">
+                      <button
+                        type="button"
+                        class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                      >
+                        <i
+                          data-lucide="heart"
+                          class="fill-[#2f2822] size-[16px]"
+                        ></i>
+                        <p class="t-caption">2</p>
+                      </button>
+                      <button
+                        type="button"
+                        class="flex h-[28px] px-[8px] hover:bg-[#2F2822]/10 border-[1px] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                      >
+                        <i
+                          data-lucide="reply"
+                          class="stroke-[2] size-[16px]"
+                        ></i>
+                        <p class="t-caption">Reply</p>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Thread 2 -->
+              <div class="flex flex-col gap-[8px]">
+                <!-- Parent Comment -->
+                <div class="flex flex-col gap-[8px]">
+                  <div class="w-full flex place-content-between items-center">
+                    <div class="flex items-center gap-[8px]">
+                      <div
+                        class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                      >
+                        <i
+                          data-lucide="user-round"
+                          class="stroke-[2] size-[16px]"
+                        ></i>
+                      </div>
+                      <p class="t-callout-bold">Jamie T.</p>
+                    </div>
+                    <p class="t-caption">1 day ago</p>
+                  </div>
+                  <p class="w-full t-body-sm">
+                    Has anyone tried the overnight option? Hoping to bake these
+                    in the morning.
+                  </p>
+                  <div class="w-full flex place-content-between">
+                    <button
+                      type="button"
+                      class="flex h-[28px] px-[10px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
+                    >
+                      <i
+                        data-lucide="heart"
+                        class="fill-[#2f2822] size-[16px]"
+                      ></i>
+                      <p class="t-caption">4</p>
+                    </button>
+                    <button
+                      type="button"
+                      class="flex h-[28px] px-[8px] hover:bg-[#2F2822]/10 border-[1px] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                    >
+                      <i data-lucide="reply" class="stroke-[2] size-[16px]"></i>
+                      <p class="t-caption">Reply</p>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Child Comment -->
+                <div class="flex pl-[16px] gap-[8px]">
+                  <div
+                    class="w-[16px] h-[44px] border-l-[1px] border-b-[1px] border-[#2F2822]/50 rounded-bl-[8px]"
+                  ></div>
+                  <div class="flex flex-col gap-[8px]">
+                    <div class="w-full flex place-content-between items-center">
+                      <div class="flex items-center gap-[8px]">
+                        <div
+                          class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                        >
+                          <i
+                            data-lucide="user-round"
+                            class="stroke-[2] size-[16px]"
+                          ></i>
+                        </div>
+                        <p class="t-callout-bold">Nina R.</p>
+                      </div>
+                      <p class="t-caption">18 hrs ago</p>
+                    </div>
+                    <p class="w-full t-body-sm">
+                      I did! Portioned the dough, covered the tray, and baked
+                      the next morning.
+                    </p>
+                    <div class="w-full flex place-content-between">
+                      <button
+                        type="button"
+                        class="flex h-[28px] px-[10px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
+                      >
+                        <i
+                          data-lucide="heart"
+                          class="fill-[#2f2822] size-[16px]"
+                        ></i>
+                        <p class="t-caption">1</p>
+                      </button>
+                      <button
+                        type="button"
+                        class="flex h-[28px] px-[8px] hover:bg-[#2F2822]/10 border-[1px] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                      >
+                        <i
+                          data-lucide="reply"
+                          class="stroke-[2] size-[16px]"
+                        ></i>
+                        <p class="t-caption">Reply</p>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Single Comment -->
+              <div class="flex flex-col gap-[8px]">
+                <div class="w-full flex place-content-between items-center">
+                  <div class="flex items-center gap-[8px]">
+                    <div
+                      class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                    >
+                      <i
+                        data-lucide="user-round"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                    </div>
+                    <p class="t-callout-bold">Mia C.</p>
+                  </div>
+                  <p class="t-caption">3 hrs ago</p>
+                </div>
+                <p class="w-full t-body-sm">
+                  Made the date and pistachio version. Definitely adding this to
+                  my weekend baking list.
+                </p>
+                <div class="w-full flex place-content-between">
+                  <button
+                    type="button"
+                    class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                  >
+                    <i
+                      data-lucide="heart"
+                      class="fill-[#2f2822] size-[16px]"
+                    ></i>
+                    <p class="t-caption">3</p>
+                  </button>
+                  <button
+                    type="button"
+                    class="flex h-[28px] px-[8px] hover:bg-[#2F2822]/10 border-[1px] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                  >
+                    <i data-lucide="reply" class="stroke-[2] size-[16px]"></i>
+                    <p class="t-caption">Reply</p>
+                  </button>
+                </div>
+              </div>
+              <!-- Separator -->
+              <div
+                class="separator w-full h-[1px] bg-[#2F2822] opacity-[30%]"
+              ></div>
+              <!-- Input Comment -->
+              <div class="flex flex-col gap-[8px]">
+                <textarea
+                  placeholder="Share your thoughts …"
+                  spellcheck="true"
+                  class="w-full min-h-[80px] p-[8px] border-[1px] border-[#2F2822] rounded-[8px]"
+                ></textarea>
+                <div class="flex items-center place-content-between">
+                  <p class="t-caption">Keep it kind and helpful :)</p>
+                  <button
+                    type="button"
+                    class="flex h-[28px] px-[8px] bg-[#424E38] items-center gap-[4px] rounded-[8px] cursor-pointer"
+                  >
+                    <p class="t-caption text-[#EDEBE7]">Share</p>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer
+        class="footer-container bg-[#D1D9C8] border-t-2 border-[#2f2822] pt-[36px] pb-[16px] flex flex-col gap-[16px] font_supreme-regular"
+      >
+        <div
+          class="footer-top mx-auto w-[1200px] bg-[#D1D9C8] flex justify-between items-top gap-[16px]"
+        >
+          <div class="footer-logo flex flex-col gap-[8px] items-start">
+            <img
+              class="logo h-[24px]"
+              src="../images/logo.svg"
+              alt="Spoonful Logo"
+            />
+            <p class="footer-description font_supreme-regular text-[14px]">
+              Discover recipes from home cooks and professional chefs,
+              <br />
+              share stories from their kitchens.
+            </p>
+          </div>
+          <div class="footer-links flex gap-[32px] text-[12px]">
+            <div class="footer-recipes flex gap-[16px]">
+              <div class="footer-recipes-cusine flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold">RECIPES</p>
+                <a href="#">Asian</a>
+                <a href="#">French</a>
+                <a href="#">Italian</a>
+                <a href="#">Middle Eastern</a>
+                <a href="#">Mexican</a>
+              </div>
+              <div class="footer-recipes-meal flex flex-col gap-[4px]">
+                <p class="footer-subheading font_supreme-bold opacity-0">
+                  RECIPES
+                </p>
+                <a href="#">Breakfast</a>
+                <a href="#">Lunch / Dinner</a>
+                <a href="#">Appetizers / Sides</a>
+                <a href="#">Desserts / Snacks</a>
+              </div>
+            </div>
+            <div class="footer-mouthful flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">MOUTHFUL</p>
+              <a href="#">Recipe Development</a>
+              <a href="#">Kitchen Nightmares</a>
+              <a href="#">Product Reviews</a>
+              <a href="#">Hot Takes</a>
+            </div>
+            <div class="footer-about flex flex-col gap-[4px]">
+              <p class="footer-subheading font_supreme-bold">ABOUT</p>
+              <a href="#">Our Story</a>
+              <a href="#">The Team</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Contact Us</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-line mx-auto w-[1200px] h-[1px] bg-[#2f2822]"></div>
+        <div
+          class="footer-bottom mx-auto w-[1200px] flex justify-between items-center text-[12px] text-[#2f2822]"
+        >
+          <p>&copy; 2026 Spoonful. All rights reserved.</p>
+          <div class="flex gap-[24px]">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Youtube</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      $(function () {
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

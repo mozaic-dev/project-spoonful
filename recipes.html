@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Spoonful | Home</title>
+    <title>Spoonful | Recipes</title>
     <link rel="stylesheet" href="style.css" />
 
     <!-- Slick -->
@@ -35,7 +35,7 @@
 
   <body>
     <!-- container -->
-    <div class="mx-auto">
+    <div class="mx-auto text-[#2F2822]">
       <!-- Header -->
       <header class="header-container bg-[#D1D9C8] border-b-2 border-[#2f2822]">
         <div
@@ -53,7 +53,7 @@
             <a href="about.html" class="nav">ABOUT</a>
           </div>
           <div
-            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-2 border-[#2f2822] rounded-full"
+            class="btn-account bg-[#E8A217] leading-none flex items-center justify-center h-[40px] w-[90px] border-1 hover:border-2 border-[#2f2822] rounded-full cursor-pointer"
           >
             SIGN IN
           </div>
@@ -61,7 +61,459 @@
       </header>
 
       <!-- Page Content -->
-      <div id="page-content"></div>
+      <!-- Page Heading -->
+      <div class="mx-auto flex w-[1200px] my-[36px]">
+        <div
+          class="w-full flex items-center place-content-between py-[24px] border-y-[1px] border-[#2F2822]"
+        >
+          <h1 class="t-title">All The Recipes</h1>
+          <!-- Search Input Field -->
+          <div
+            class="h-[44px] flex items-center place-content-between gap-[8px]"
+          >
+            <input
+              class="t-footnote w-[320px] h-full px-[16px] border-[1px] border-[#2F2822] rounded-full"
+              type="search"
+              placeholder="Search recipes or ingredients"
+            />
+            <button
+              class="p-[13px] hover:bg-[#2F2822]/10 border-[1px] border-[#2F2822] rounded-full cursor-pointer"
+            >
+              <i data-lucide="search" class="stroke-[2] size-[16px]"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-auto flex w-[1200px] gap-[16px] mb-[36px]">
+        <!-- Filters -->
+        <div
+          class="w-1/4 bg-[#D1D9C8] flex flex-col gap-[16px] p-[24px] border border-[#2f2822] rounded-[16px]"
+        >
+          <div class="w-full flex items-center place-content-between">
+            <h3 class="t-h3">Filters</h3>
+            <button class="cursor-pointer hover:underline" type="reset">
+              <p class="t-caption">Reset All</p>
+            </button>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Meal -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Meal Type</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Breakfast</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Lunch / Dinner</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Appetizers / Sides</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                checked
+                class="border-black accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Desserts / Snacks</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Cuisine -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Cuisine</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Asian</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">French</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Italian</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Mexican</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Middle Eastern</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Diet -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">Dietary Preference</p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Dairy-free</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Gluten-free</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Halal</p>
+            </div>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Vegan</p>
+            </div>
+
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Vegetarian</p>
+            </div>
+          </div>
+
+          <div
+            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+          ></div>
+
+          <!-- Recipe Time -->
+          <div class="flex flex-col gap-[4px]">
+            <p class="t-callout uppercase text-[#424E38]">
+              Max Recipe Time (hours)
+            </p>
+            <div class="flex items-center gap-[8px]">
+              <input
+                type="checkbox"
+                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
+              />
+              <p class="t-body-sm">Unlimited</p>
+            </div>
+            <input
+              type="range"
+              min="0.5"
+              max="3"
+              step="0.5"
+              class="accent-[#2f2822]"
+            />
+            <div class="w-full flex place-content-between t-body-sm">
+              <p>0.5</p>
+              <p>1</p>
+              <p>1.5</p>
+              <p>2</p>
+              <p>2.5</p>
+              <p>3+</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="flex items-center justify-center w-full h-[44px] t-btn bg-[#E8A217] border-1 hover:border-2 border-[#2f2822] rounded-[8px] cursor-pointer"
+          >
+            Apply Filters
+          </button>
+        </div>
+
+        <!-- Results -->
+        <div class="w-3/4 flex flex-col gap-[24px]">
+          <div class="w-full px-[8px] flex items-center place-content-between">
+            <h4 class="t-h4">5 Recipes For You</h4>
+            <div class="flex items-center gap-[8px]">
+              <p class="t-body">Sort By:</p>
+              <select
+                name="Sort"
+                defaultValue="Popular"
+                id="sort"
+                class="border-1 border-[#2F2822] px-[12px] py-[8px] rounded-[8px]"
+              >
+                <option value="Popular">Popular</option>
+                <option value="Newest">Newest First</option>
+                <option value="Oldest">Oldest First</option>
+                <option value="Ascending">A → Z</option>
+                <option value="Descending">Z ← A</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-[16px]">
+            <div
+              class="flex flex-col gap-[12px] hover:bg-[#2f2822]/10 p-[12px] border-[1px] rounded-[16px] cursor-pointer"
+              onclick="window.location.replace('recipes/cookies.html')"
+            >
+              <img
+                src="images/cookie.jpeg"
+                alt="Cookies"
+                class="h-[200px] object-cover rounded-[6px] border-[#2f2822]/50 border-[1px]"
+              />
+              <div class="flex flex-col gap-[8px]">
+                <p class="t-label">Chocolate Date Pecan Cookies</p>
+                <div class="flex place-content-between t-caption">
+                  <p>Mobin A.</p>
+                  <p>10 Jun 2026</p>
+                </div>
+                <div
+                  class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+                ></div>
+                <div class="flex place-content-between t-caption">
+                  <div class="flex gap-[4px]">
+                    <i data-lucide="timer" class="stroke-[2] size-[16px]"></i>
+                    1 hr 15 min
+                  </div>
+                  <div class="flex gap-[12px]">
+                    <div class="flex gap-[4px]">
+                      <i data-lucide="eye" class="stroke-[2] size-[16px]"></i>
+                      <p>839</p>
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="bookmark"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      46
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="message-circle-more"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      5
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-[12px] p-[12px] border-[1px] rounded-[16px] cursor-pointer"
+            >
+              <img
+                src="images/tart.jpeg"
+                alt="Tart"
+                class="h-[200px] object-cover rounded-[6px] border-[#2f2822]/50 border-[1px]"
+              />
+              <div class="flex flex-col gap-[8px]">
+                <p class="t-label">Pecan Tartlette</p>
+                <div class="flex place-content-between t-caption">
+                  <p>Mobin A.</p>
+                  <p>17 Aug 2026</p>
+                </div>
+                <div
+                  class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+                ></div>
+                <div class="flex place-content-between t-caption">
+                  <div class="flex gap-[4px]">
+                    <i data-lucide="timer" class="stroke-[2] size-[16px]"></i>
+                    1 hr 15 min
+                  </div>
+                  <div class="flex gap-[12px]">
+                    <div class="flex gap-[4px]">
+                      <i data-lucide="eye" class="stroke-[2] size-[16px]"></i>
+                      <p>615</p>
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="bookmark"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      34
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="message-circle-more"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      7
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-[12px] p-[12px] border-[1px] rounded-[16px] cursor-pointer"
+            >
+              <img
+                src="images/maarouk.jpeg"
+                alt="Maarouk"
+                class="h-[200px] object-cover rounded-[6px] border-[#2f2822]/50 border-[1px]"
+              />
+              <div class="flex flex-col gap-[8px]">
+                <p class="t-label">Maarouk w/ Dates</p>
+                <div class="flex place-content-between t-caption">
+                  <p>Mobin A.</p>
+                  <p>9 Jan 2026</p>
+                </div>
+                <div
+                  class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+                ></div>
+                <div class="flex place-content-between t-caption">
+                  <div class="flex gap-[4px]">
+                    <i data-lucide="timer" class="stroke-[2] size-[16px]"></i>
+                    1 hr 15 min
+                  </div>
+                  <div class="flex gap-[12px]">
+                    <div class="flex gap-[4px]">
+                      <i data-lucide="eye" class="stroke-[2] size-[16px]"></i>
+                      <p>839</p>
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="bookmark"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      46
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="message-circle-more"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      5
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-[12px] p-[12px] border-[1px] rounded-[16px] cursor-pointer"
+            >
+              <img
+                src="images/donut.jpeg"
+                alt="Donut"
+                class="h-[200px] object-cover rounded-[6px] border-[#2f2822]/50 border-[1px]"
+              />
+              <div class="flex flex-col gap-[8px]">
+                <p class="t-label">Cinnamon Sugar Kkwabaegi</p>
+                <div class="flex place-content-between t-caption">
+                  <p>Mobin A.</p>
+                  <p>27 Dec 2023</p>
+                </div>
+                <div
+                  class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+                ></div>
+                <div class="flex place-content-between t-caption">
+                  <div class="flex gap-[4px]">
+                    <i data-lucide="timer" class="stroke-[2] size-[16px]"></i>
+                    1 hr 15 min
+                  </div>
+                  <div class="flex gap-[12px]">
+                    <div class="flex gap-[4px]">
+                      <i data-lucide="eye" class="stroke-[2] size-[16px]"></i>
+                      <p>839</p>
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="bookmark"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      46
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="message-circle-more"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      5
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-[12px] p-[12px] border-[1px] rounded-[16px] cursor-pointer"
+            >
+              <img
+                src="https://www.seriouseats.com/thmb/iN8ajweXOH8LR6AT1oUHRCwBrmU=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1999x0:2001x2)/20251216-Matcha-Swiss-Roll-Qi-Ai-NEW-a01271be1a6a4b849b959d26b0086766.jpg"
+                alt="Matcha Chifon Cake"
+                class="h-[200px] object-cover rounded-[6px] border-[#2f2822]/50 border-[1px]"
+              />
+              <div class="flex flex-col gap-[8px]">
+                <p class="t-label">Matcha Chifon Cake</p>
+                <div class="flex place-content-between t-caption">
+                  <p>Genevieve Y.</p>
+                  <p>23 Dec 2025</p>
+                </div>
+                <div
+                  class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
+                ></div>
+                <div class="flex place-content-between t-caption">
+                  <div class="flex gap-[4px]">
+                    <i data-lucide="timer" class="stroke-[2] size-[16px]"></i>
+                    1 hr 15 min
+                  </div>
+                  <div class="flex gap-[12px]">
+                    <div class="flex gap-[4px]">
+                      <i data-lucide="eye" class="stroke-[2] size-[16px]"></i>
+                      <p>839</p>
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="bookmark"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      46
+                    </div>
+                    <div class="flex gap-[4px]">
+                      <i
+                        data-lucide="message-circle-more"
+                        class="stroke-[2] size-[16px]"
+                      ></i>
+                      5
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <!-- Footer -->
       <footer
@@ -135,7 +587,13 @@
 
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-
+    <script>
+      $(function () {
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      });
+    </script>
     <script src="script.js"></script>
   </body>
 </html>

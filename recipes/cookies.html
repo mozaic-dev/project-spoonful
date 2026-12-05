@@ -66,202 +66,122 @@
         <div
           class="w-full flex items-center place-content-between py-[24px] border-y-[1px] border-[#2F2822]"
         >
-          <h1 class="t-title">All The Recipes</h1>
-          <!-- Search Input Field -->
-          <div
-            class="h-[44px] flex items-center place-content-between gap-[8px]"
-          >
-            <input
-              class="t-footnote w-[320px] h-full px-[16px] border-[1px] border-[#2F2822] rounded-full"
-              type="search"
-              placeholder="Search recipes or ingredients"
-            />
-            <button
-              class="p-[13px] hover:bg-[#2F2822]/10 border-[1px] border-[#2F2822] rounded-full cursor-pointer"
-            >
-              <i data-lucide="search" class="stroke-[2] size-[16px]"></i>
-            </button>
-          </div>
+          <h1 class="t-title">Chocolate Date Pecan Cookies</h1>
         </div>
       </div>
 
       <div class="mx-auto flex w-[1200px] gap-[16px] mb-[36px]">
         <!-- Ingredients -->
         <div
-          class="w-1/4 bg-[#D1D9C8] flex flex-col gap-[16px] p-[24px] border border-[#2f2822] rounded-[16px]"
+          class="w-1/4 h-fit bg-[#D1D9C8] flex flex-col gap-[16px] p-[24px] border border-[#2f2822] rounded-[16px]"
         >
-          <div class="w-full flex items-center place-content-between">
-            <h3 class="t-h3">Filters</h3>
-            <button class="cursor-pointer hover:underline" type="reset">
-              <p class="t-caption">Reset All</p>
-            </button>
-          </div>
-
+          <h4 class="t-h4">Ingredients</h4>
+          <!-- Section -->
+          <section class="flex flex-col gap-[8px]">
+            <div class="flex items-center gap-[8px]">
+              <p class="text-nowrap t-ingredient-section uppercase">Batter</p>
+              <div class="w-full h-[1px] bg-[#2f2822]"></div>
+            </div>
+            <ul
+              class="grid grid-cols-[auto_auto_1fr] gap-x-[12px] gap-y-[8px] t-ingredient"
+            >
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">280 g</span>
+                <span aria-hidden="true">—</span>
+                <span>all-purpose flour</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">1 pinch</span>
+                <span aria-hidden="true">—</span>
+                <span>salt</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">1 tsp</span>
+                <span>—</span>
+                <span>baking soda</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">120 g</span>
+                <span>—</span>
+                <span>unsalted butter</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">200 g</span>
+                <span>—</span>
+                <span>brown sugar</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">100 g</span>
+                <span>—</span>
+                <span>granulated sugar</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">1 tsp</span>
+                <span>—</span>
+                <span>espresso powder</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">1 tsp</span>
+                <span>—</span>
+                <span>vanilla</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">2</span>
+                <span aria-hidden="true">—</span>
+                <span>eggs</span>
+              </li>
+            </ul>
+          </section>
+          <!-- Section -->
+          <section class="flex flex-col gap-[8px]">
+            <div class="flex items-center gap-[8px]">
+              <p class="text-nowrap t-ingredient-section uppercase">
+                Topping Options
+              </p>
+              <div class="w-full h-[1px] bg-[#2f2822]"></div>
+            </div>
+            <ul
+              class="grid grid-cols-[auto_1fr] gap-x-[12px] gap-y-[8px] t-ingredient"
+            >
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">01</span>
+                <span>Chocolate Chip + Dark Chocolate</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">02</span>
+                <span>Date + Pecan + Dark Chocolate</span>
+              </li>
+              <li class="contents">
+                <span class="t-ingredient-qty text-right">03</span>
+                <span>Date + Pistachio</span>
+              </li>
+            </ul>
+          </section>
           <div
-            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
-          ></div>
-
-          <!-- Meal -->
-          <div class="flex flex-col gap-[4px]">
-            <p class="t-callout uppercase text-[#424E38]">Meal Type</p>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Breakfast</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Lunch / Dinner</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Appetizers / Sides</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                checked
-                class="border-black accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Desserts / Snacks</p>
-            </div>
-          </div>
-
-          <div
-            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
-          ></div>
-
-          <!-- Cuisine -->
-          <div class="flex flex-col gap-[4px]">
-            <p class="t-callout uppercase text-[#424E38]">Cuisine</p>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Asian</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">French</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Italian</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Mexican</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Middle Eastern</p>
-            </div>
-          </div>
-
-          <div
-            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
-          ></div>
-
-          <!-- Diet -->
-          <div class="flex flex-col gap-[4px]">
-            <p class="t-callout uppercase text-[#424E38]">Dietary Preference</p>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Dairy-free</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Gluten-free</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Halal</p>
-            </div>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Vegan</p>
-            </div>
-
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Vegetarian</p>
-            </div>
-          </div>
-
-          <div
-            class="footer-line mx-auto opacity-30 w-full h-[1px] bg-[#2f2822]"
-          ></div>
-
-          <!-- Recipe Time -->
-          <div class="flex flex-col gap-[4px]">
-            <p class="t-callout uppercase text-[#424E38]">
-              Max Recipe Time (hours)
-            </p>
-            <div class="flex items-center gap-[8px]">
-              <input
-                type="checkbox"
-                class="accent-[#E8A217] rounded-[4px] mx-[2px] size-[20px]"
-              />
-              <p class="t-body-sm">Unlimited</p>
-            </div>
-            <input
-              type="range"
-              min="0.5"
-              max="3"
-              step="0.5"
-              class="accent-[#2f2822]"
-            />
-            <div class="w-full flex place-content-between t-body-sm">
-              <p>0.5</p>
-              <p>1</p>
-              <p>1.5</p>
-              <p>2</p>
-              <p>2.5</p>
-              <p>3+</p>
-            </div>
-          </div>
-          <button
-            type="button"
-            class="flex items-center justify-center w-full h-[44px] t-btn bg-[#E8A217] border-1 hover:border-2 border-[#2f2822] rounded-[8px] cursor-pointer"
+            class="flex flex-col gap-[12px] p-[16px] bg-[#EDEBE7] border-[1px] border-[#2F2822] rounded-[8px]"
           >
-            Apply Filters
-          </button>
+            <p class="">Recipe Multiplier</p>
+            <div class="grid grid-cols-[1fr_1fr_1fr] gap-[12px] h-[40px]">
+              <button
+                type="button"
+                class="bg-[#E8A217] border-[1px] border-[#2F2822] rounded-[8px] cursor-pointer"
+              >
+                1×
+              </button>
+              <button
+                type="button"
+                class="border-[1px] border-[#2F2822] rounded-[8px] hover:bg-[#2F2822]/10 cursor-pointer"
+              >
+                2×
+              </button>
+              <button
+                type="button"
+                class="border-[1px] border-[#2F2822] rounded-[8px] hover:bg-[#2F2822]/10 cursor-pointer"
+              >
+                3×
+              </button>
+            </div>
+          </div>
         </div>
 
         <!-- Story & Instructions -->
@@ -269,10 +189,12 @@
 
         <!-- Photos & Comments -->
         <div class="w-1/3 flex flex-col gap-[24px]">
-          <img
-            class="w-full aspect-square bg-slate-700 object-cover rounded-[16px]"
-            src="../images/recipe-1.jpg"
-          />
+          <div class="overflow-hidden rounded-[16px]">
+            <img
+              src="../images/cookie.jpeg"
+              class="w-full aspect-square object-cover transition-transform duration-300 ease-in-out hover:scale-125"
+            />
+          </div>
           <div class="flex flex-col gap-[8px]">
             <h4 class="t-h4">Community Comments</h4>
             <div
@@ -285,11 +207,11 @@
                   <div class="w-full flex place-content-between items-center">
                     <div class="flex items-center gap-[8px]">
                       <div
-                        class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                        class="flex justify-center items-center size-[32px] bg-[#424E38] rounded-full"
                       >
                         <i
                           data-lucide="user-round"
-                          class="stroke-[2] size-[16px]"
+                          class="stroke-[2] size-[16px] stroke-[#EDEBE7]"
                         ></i>
                       </div>
                       <p class="t-callout-bold">Amelia L.</p>
@@ -303,7 +225,7 @@
                   <div class="w-full flex place-content-between">
                     <button
                       type="button"
-                      class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                      class="flex h-[28px] px-[12px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
                     >
                       <i
                         data-lucide="heart"
@@ -329,7 +251,7 @@
                     <div class="w-full flex place-content-between items-center">
                       <div class="flex items-center gap-[8px]">
                         <div
-                          class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                          class="flex justify-center items-center size-[32px] bg-[#D1D9C8] rounded-full"
                         >
                           <i
                             data-lucide="user-round"
@@ -346,7 +268,7 @@
                     <div class="w-full flex place-content-between">
                       <button
                         type="button"
-                        class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                        class="flex h-[28px] px-[12px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
                       >
                         <i
                           data-lucide="heart"
@@ -376,11 +298,11 @@
                   <div class="w-full flex place-content-between items-center">
                     <div class="flex items-center gap-[8px]">
                       <div
-                        class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                        class="flex justify-center items-center size-[32px] bg-[#424E38] rounded-full"
                       >
                         <i
                           data-lucide="user-round"
-                          class="stroke-[2] size-[16px]"
+                          class="stroke-[2] size-[16px] stroke-[#EDEBE7]"
                         ></i>
                       </div>
                       <p class="t-callout-bold">Jamie T.</p>
@@ -394,7 +316,7 @@
                   <div class="w-full flex place-content-between">
                     <button
                       type="button"
-                      class="flex h-[28px] px-[10px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
+                      class="flex h-[28px] px-[12px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
                     >
                       <i
                         data-lucide="heart"
@@ -421,7 +343,7 @@
                     <div class="w-full flex place-content-between items-center">
                       <div class="flex items-center gap-[8px]">
                         <div
-                          class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                          class="flex justify-center items-center size-[32px] bg-[#D1D9C8] rounded-full"
                         >
                           <i
                             data-lucide="user-round"
@@ -439,7 +361,7 @@
                     <div class="w-full flex place-content-between">
                       <button
                         type="button"
-                        class="flex h-[28px] px-[10px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
+                        class="flex h-[28px] px-[12px] bg-[#E8A217] items-center gap-[4px] rounded-full cursor-pointer"
                       >
                         <i
                           data-lucide="heart"
@@ -466,11 +388,11 @@
                 <div class="w-full flex place-content-between items-center">
                   <div class="flex items-center gap-[8px]">
                     <div
-                      class="flex justify-center items-center size-[24px] bg-[#D1D9C8] rounded-full"
+                      class="flex justify-center items-center size-[32px] bg-[#424E38] rounded-full"
                     >
                       <i
                         data-lucide="user-round"
-                        class="stroke-[2] size-[16px]"
+                        class="stroke-[2] size-[16px] stroke-[#EDEBE7]"
                       ></i>
                     </div>
                     <p class="t-callout-bold">Mia C.</p>
@@ -484,7 +406,7 @@
                 <div class="w-full flex place-content-between">
                   <button
                     type="button"
-                    class="flex h-[28px] px-[10px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
+                    class="flex h-[28px] px-[12px] hover:bg-[#E8A217]/50 border-[1px] border-[#2F2822] items-center gap-[4px] rounded-full cursor-pointer"
                   >
                     <i
                       data-lucide="heart"

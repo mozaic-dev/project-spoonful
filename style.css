@@ -134,6 +134,31 @@
   font-style: normal;
   font-size: 16px;
 }
+.t-ingredient {
+  font-family: "Obelmono", monospace;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 14px;
+}
+.t-ingredient-section {
+  font-family: "Obelmono", monospace;
+  font-weight: semi-bold;
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: 2%;
+}
+.t-ingredient-qty {
+  font-family: "Obelmono", monospace;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 14px;
+}
+table tr {
+  height: 32px;
+}
+table tr td:first-child {
+  text-align: right;
+}
 
 a:hover {
   text-decoration: underline;

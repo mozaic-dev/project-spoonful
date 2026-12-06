@@ -84,13 +84,47 @@
   font-size: 14px;
   line-height: 18px;
 }
+.t-number {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 26px;
+}
 .t-label {
   font-family: "Supreme", sans-serif;
   font-weight: bold;
   font-style: normal;
   font-size: 16px;
 }
+.t-label-meta {
+  font-family: "Supreme", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11px;
+}
+.t-label-value {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 18px;
+}
+.t-breadcrumb {
+  font-family: "Supreme", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+}
+.t-breadcrumb-active {
+  font-family: "Supreme", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 14px;
+}
 .t-quote {
+  font-family: "Supreme", sans-serif;
+  font-weight: normal;
+  font-style: italic;
+  font-size: 22px;
 }
 .t-footnote {
   font-family: "Supreme", sans-serif;
@@ -124,9 +158,9 @@
 }
 .t-btn-sm {
   font-family: "Supreme", sans-serif;
-  font-weight: normal;
+  font-weight: bold;
   font-style: normal;
-  font-size: 12px;
+  font-size: 14px;
 }
 .t-btn-nav {
   font-family: "Supreme", sans-serif;

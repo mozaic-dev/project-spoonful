@@ -1,0 +1,64 @@
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .print-hide {
+    display: none !important;
+  }
+
+  .recipe-print-heading {
+    width: auto !important;
+    margin: 0 0 16px !important;
+    gap: 0 !important;
+  }
+
+  .recipe-print-heading > div:last-child {
+    padding: 0 0 12px !important;
+    border-color: #777 !important;
+  }
+
+  .recipe-print-heading h1 {
+    font-size: 28pt !important;
+  }
+
+  .recipe-print-heading > div:last-child > div {
+    justify-content: flex-start !important;
+    flex-wrap: wrap;
+    gap: 16px !important;
+  }
+
+  .recipe-print-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+    align-items: start;
+    width: auto !important;
+    margin: 0 !important;
+    gap: 24px !important;
+  }
+
+  .recipe-print-layout > div {
+    width: auto !important;
+  }
+
+  .recipe-print-layout > div:first-child {
+    padding: 12px !important;
+    background: #fff !important;
+    border-radius: 0 !important;
+  }
+
+  .recipe-print-layout h4 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .recipe-instructions > div {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+}
